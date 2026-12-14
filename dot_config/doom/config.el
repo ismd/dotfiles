@@ -342,6 +342,21 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
 
 (global-visual-line-mode +1)
 
+;; X11 Emacs under XWayland: Hyprland doesn't hand the X clipboard over to
+;; native Wayland apps, so also push every kill to the Wayland clipboard.
+(when (and (eq window-system 'x)
+           (getenv "WAYLAND_DISPLAY")
+           (executable-find "wl-copy"))
+  (defun my/wl-copy (text)
+    (gui-select-text text)
+    (let ((proc (make-process :name "wl-copy"
+                              :command '("wl-copy")
+                              :connection-type 'pipe
+                              :noquery t)))
+      (process-send-string proc text)
+      (process-send-eof proc)))
+  (setq interprogram-cut-function #'my/wl-copy))
+
 (after! calendar
   (setq calendar-week-start-day 1))
 

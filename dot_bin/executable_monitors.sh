@@ -17,7 +17,7 @@ apply_monitors() {
             conf="$conf"$'\n'"hl.monitor({ output = \"$mon\", mode = \"preferred\", position = \"auto\", scale = 1.5, vrr = 0 })"
         done <<< "$external"
     else
-        conf="hl.monitor({ output = \"$INTERNAL_MONITOR\", mode = \"preferred\", position = \"auto\", scale = 1.5, vrr = 0 })"
+        conf="hl.monitor({ output = \"$INTERNAL_MONITOR\", mode = \"3072x1920@120\", position = \"auto\", scale = 1.5, vrr = 0 })"
     fi
 
     echo "$conf" > "$MONITORS_CONF"

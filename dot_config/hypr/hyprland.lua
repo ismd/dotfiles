@@ -44,31 +44,31 @@ hl.config({
     resize_on_border = false,
   },
 
-  decoration = {
-    rounding_power = 2.0,
+  -- decoration = {
+  --   rounding_power = 2.0,
 
-    shadow = {
-      enabled = true,
-      range = 4,
-      render_power = 3,
-      color = 0xee1a1a1a,
-    },
+  --   shadow = {
+  --     enabled = true,
+  --     range = 4,
+  --     render_power = 3,
+  --     color = 0xee1a1a1a,
+  --   },
 
-    blur = {
-      enabled = true,
-      passes = 1,
-      size = 3,
-      vibrancy = 0.1696,
-    },
-  },
+  --   blur = {
+  --     enabled = true,
+  --     passes = 1,
+  --     size = 3,
+  --     vibrancy = 0.1696,
+  --   },
+  -- },
 
-  animations = {
-    enabled = true,
-  },
+  -- animations = {
+  --   enabled = true,
+  -- },
 
-  dwindle = {
-    preserve_split = true,
-  },
+  -- dwindle = {
+  --   preserve_split = true,
+  -- },
 
   master = {
     mfact = 0.7,
@@ -309,3 +309,4 @@ require("dms.windowrules")
 require("dms.cursor")
 require("dms.binds")
 require("dms.binds-user")
+require("dms.animations")

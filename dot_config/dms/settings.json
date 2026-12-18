@@ -183,7 +183,9 @@
           "showWorkspaceApps": true,
           "maxWorkspaceIcons": 1,
           "workspaceFollowFocus": true,
-          "showOccupiedWorkspacesOnly": true
+          "showOccupiedWorkspacesOnly": true,
+          "workspaceIndicatorCompact": true,
+          "scrollEnabled": false
         }
       ],
       "centerWidgets": [
@@ -194,6 +196,10 @@
         },
         {
           "id": "weather",
+          "enabled": true
+        },
+        {
+          "id": "notificationButton",
           "enabled": true
         }
       ],
@@ -207,27 +213,17 @@
           "enabled": true
         },
         {
-          "id": "notificationButton",
-          "enabled": true
-        },
-        {
-          "id": "separator",
-          "enabled": true
-        },
-        {
           "id": "systemTray",
-          "enabled": true
+          "enabled": true,
+          "trayUseInlineExpansion": false,
+          "trayPopupSingleLine": true,
+          "trayAutoOverflow": true,
+          "trayMaxVisibleItems": 0,
+          "trayIconSpacing": 0
         },
         {
           "id": "separator",
           "enabled": true
-        },
-        {
-          "id": "battery",
-          "enabled": true,
-          "batteryDirection": "vertical",
-          "showBatteryPercentOnlyOnBattery": false,
-          "showBatteryPowerCharging": false
         },
         {
           "id": "controlCenterButton",
@@ -261,17 +257,24 @@
           ]
         },
         {
+          "id": "battery",
+          "enabled": true,
+          "batteryDirection": "vertical",
+          "showBatteryPercentOnlyOnBattery": false,
+          "showBatteryPowerCharging": false
+        },
+        {
           "id": "clock",
           "enabled": true
         }
       ],
       "spacing": 4,
-      "innerPadding": 0,
+      "innerPadding": -4,
       "bottomGap": 0,
-      "transparency": 1,
+      "transparency": 0.97,
       "widgetTransparency": 1,
       "squareCorners": false,
-      "noBackground": false,
+      "noBackground": true,
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -306,14 +309,15 @@
       "widgetPadding": 12,
       "barInsetPadding": 4,
       "hoverPopouts": false,
-      "iconScale": 1.2,
-      "followInterfaceStyle": false,
+      "iconScale": 1.4,
+      "followInterfaceStyle": true,
       "widgetFollowInterfaceStyle": true,
       "dot": false,
       "island": false,
       "islandNotch": false,
       "islandFloating": false,
-      "islandPlacement": "free"
+      "islandPlacement": "free",
+      "widgetStyle": "pills"
     }
   ],
   "builtInPluginSettings": {
@@ -602,5 +606,17 @@
   "lockScreenWallpaperPath": "/home/ismd/Pictures/Wallpapers/20260816_0011.jpg",
   "motionDuration": 0,
   "controlCenterColumns": 8,
-  "lowerDisplayRefreshRateOnBattery": true
+  "lowerDisplayRefreshRateOnBattery": true,
+  "blurBorderEnabled": true,
+  "blurEnabled": false,
+  "blurBorderSeeded": true,
+  "springBounce": 1,
+  "systemTrayIconTintMode": "none",
+  "systemTrayIconTintSaturation": 20,
+  "systemTrayIconTintStrength": 15,
+  "interfaceStyle": "expressive",
+  "blurForegroundLayers": true,
+  "screenCornersEnabled": false,
+  "radiusMode": "scale",
+  "compositorAnimationPreset": "stock"
 }

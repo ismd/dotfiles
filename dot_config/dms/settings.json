@@ -618,5 +618,10 @@
   "blurForegroundLayers": true,
   "screenCornersEnabled": false,
   "radiusMode": "scale",
-  "compositorAnimationPreset": "stock"
+  "compositorAnimationPreset": "stock",
+  "iconThemePerMode": true,
+  "iconThemeDark": "Qogir-Dark",
+  "iconThemeLight": "Qogir-Light",
+  "terminalPalette": "default",
+  "matugenChromiumPolicy": true
 }

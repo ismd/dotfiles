@@ -56,7 +56,6 @@ yay -S --noconfirm --needed \
     fd \
     ffmpeg \
     ffmpegthumbnailer \
-    ffuf \
     fish-lsp \
     foliate \
     fwupd \

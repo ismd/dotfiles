@@ -492,7 +492,7 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
         '("~/coding")))
 
 (after! python
-  (set-eglot-client! '(python-mode python-ts-mode) '("ty" "server")))
+  (set-eglot-client! '(python-mode python-ts-mode) '("basedpyright-langserver" "--stdio")))
 
 (after! treemacs
   (setq treemacs-indentation '(20 px)

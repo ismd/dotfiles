@@ -224,7 +224,10 @@
         },
         {
           "id": "battery",
-          "enabled": true
+          "enabled": true,
+          "batteryDirection": "vertical",
+          "showBatteryPercentOnlyOnBattery": false,
+          "showBatteryPowerCharging": false
         },
         {
           "id": "controlCenterButton",
@@ -299,7 +302,7 @@
       "attachToScreenEdge": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "widgetPadding": 12,
       "barInsetPadding": 4,
       "hoverPopouts": false,
@@ -327,7 +330,7 @@
       "trigger": "qrg"
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 38,
   "dockConfigs": [
     {
@@ -354,10 +357,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -594,5 +599,8 @@
   ],
   "lockScreenFontFamily": "CaskaydiaCove Nerd Font",
   "appLauncherGridColumns": 4,
-  "lockScreenWallpaperPath": "/home/ismd/Pictures/Wallpapers/20260816_0011.jpg"
+  "lockScreenWallpaperPath": "/home/ismd/Pictures/Wallpapers/20260816_0011.jpg",
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "lowerDisplayRefreshRateOnBattery": true
 }

@@ -623,5 +623,6 @@
   "iconThemeDark": "Qogir-Dark",
   "iconThemeLight": "Qogir-Light",
   "terminalPalette": "default",
-  "matugenChromiumPolicy": true
+  "matugenChromiumPolicy": true,
+  "reduceMotion": false
 }

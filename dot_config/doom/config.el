@@ -567,6 +567,8 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
 (use-package! atomic-chrome
   :config
   (setq atomic-chrome-buffer-open-style 'frame
+        atomic-chrome-create-file-strategy '(("/tmp/atomic-chrome/")
+                                             (buffer :extension (nil)))
         atomic-chrome-url-major-mode-alist '(("github\\.com" . gfm-mode)
                                              ("gitlab\\.com" . gfm-mode)
                                              ("reddit\\.com" . markdown-mode)))

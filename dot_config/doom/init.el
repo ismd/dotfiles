@@ -163,7 +163,7 @@
        ;;plantuml          ; diagrams for confusing people more
        ;;graphviz          ; diagrams for confusing yourself even more
        ;;purescript        ; javascript, but functional
-       (python +lsp +tree-sitter) ; beautiful is better than ugly
+       (python +lsp +pyright +tree-sitter +uv) ; beautiful is better than ugly
        (qt +lsp +tree-sitter) ; the 'cutest' gui framework ever
        ;;racket            ; a DSL for DSLs
        ;;raku              ; the artist formerly known as perl6

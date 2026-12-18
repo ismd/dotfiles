@@ -491,6 +491,9 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
   (setq projectile-project-search-path
         '("~/coding")))
 
+(after! python
+  (set-eglot-client! '(python-mode python-ts-mode) '("ty" "server")))
+
 (after! treemacs
   (setq treemacs-indentation '(20 px)
         treemacs-width 30)

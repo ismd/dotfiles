@@ -135,6 +135,7 @@ yay -S --noconfirm --needed \
     ttf-nerd-fonts-symbols \
     ttf-sourcecodepro-nerd \
     ttf-ubuntu-nerd \
+    ty \
     viewnior \
     vpl-gpu-rt \
     vscode-json-languageserver \

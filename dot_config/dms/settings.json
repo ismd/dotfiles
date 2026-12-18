@@ -217,7 +217,7 @@
           "enabled": true,
           "trayUseInlineExpansion": false,
           "trayPopupSingleLine": true,
-          "trayAutoOverflow": true,
+          "trayAutoOverflow": false,
           "trayMaxVisibleItems": 0,
           "trayIconSpacing": 0
         },

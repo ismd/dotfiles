@@ -2,7 +2,7 @@
 ---- MONITORS ----
 ------------------
 
-require("monitors")
+-- require("monitors")
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -310,3 +310,4 @@ require("dms.cursor")
 require("dms.binds")
 require("dms.binds-user")
 require("dms.animations")
+require("dms.outputs")

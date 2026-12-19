@@ -354,6 +354,7 @@
       "spacing": 4,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": false,
@@ -606,7 +607,7 @@
   "lockScreenWallpaperPath": "/home/ismd/Pictures/Wallpapers/20260816_0011.jpg",
   "motionDuration": 0,
   "controlCenterColumns": 8,
-  "lowerDisplayRefreshRateOnBattery": true,
+  "lowerDisplayRefreshRateOnBattery": false,
   "blurBorderEnabled": true,
   "blurEnabled": false,
   "blurBorderSeeded": true,
@@ -624,5 +625,6 @@
   "iconThemeLight": "Qogir-Light",
   "terminalPalette": "default",
   "matugenChromiumPolicy": true,
-  "reduceMotion": false
+  "reduceMotion": false,
+  "displayProfileAutoSelect": true
 }

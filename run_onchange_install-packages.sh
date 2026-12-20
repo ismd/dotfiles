@@ -92,6 +92,7 @@ yay -S --noconfirm --needed \
     mc \
     mediainfo \
     neovim \
+    networkmanager-openvpn \
     nftables \
     nmap \
     nordzy-cursors \

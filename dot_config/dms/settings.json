@@ -626,5 +626,6 @@
   "terminalPalette": "default",
   "matugenChromiumPolicy": true,
   "reduceMotion": false,
-  "displayProfileAutoSelect": true
+  "displayProfileAutoSelect": true,
+  "batteryPopoutStyle": "card"
 }

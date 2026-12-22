@@ -152,7 +152,7 @@ hl.device({
 
 hl.device({
   name = "logitech-mx-anywhere-3s",
-  sensitivity = 0.2,
+  sensitivity = -0.7,
   scroll_factor = 6.0,
 })
 

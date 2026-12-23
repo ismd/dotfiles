@@ -274,6 +274,8 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
 
 (map! "C-="                #'doom/increase-font-size
       "C--"                #'doom/decrease-font-size
+      "C-<"                #'previous-buffer
+      "C->"                #'next-buffer
       "C-0"                #'doom/reset-font-size
       "C-k"                #'ismd/delete-line
       "C-s"                #'+default/search-buffer

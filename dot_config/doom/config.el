@@ -497,7 +497,7 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
                 '(:basedpyright (:analysis (:typeCheckingMode "standard")))))
 
 (after! treemacs
-  (setq treemacs-indentation '(20 px)
+  (setq treemacs-indentation '(22 px)
         treemacs-width 30)
   (treemacs-follow-mode +1)
 

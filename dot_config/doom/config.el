@@ -610,6 +610,10 @@ layout saved by `ismd/dirvish-dual-pane'.  Outside of it, just call
         ("C-c C-p" . copilot-previous-completion)
         ("M-f"     . copilot-accept-completion-by-word)))
 
+(use-package! difftastic-bindings
+  :after magit
+  :config (difftastic-bindings-mode))
+
 (use-package! dirvish
   :hook
   (dirvish-directory-view-mode . ismd/dirvish-setup-pane)

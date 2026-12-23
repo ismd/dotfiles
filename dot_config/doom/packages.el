@@ -61,6 +61,8 @@
 
 (package! copilot)
 
+(package! difftastic)
+
 (package! ef-themes)
 
 (package! eldoc-box)

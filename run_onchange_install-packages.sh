@@ -25,6 +25,7 @@ yay -S --noconfirm --needed \
     cups \
     cups-pdf \
     cups-pk-helper \
+    difftastic \
     direnv \
     discord \
     dux-files-bin \

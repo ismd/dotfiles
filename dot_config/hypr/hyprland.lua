@@ -158,7 +158,7 @@ hl.device({
 
 hl.device({
   name = "razer-razer-deathadder-v3-pro-2",
-  sensitivity = -0.3,
+  sensitivity = -0.4,
   scroll_factor = 1.0,
 })
 

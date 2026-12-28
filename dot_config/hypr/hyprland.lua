@@ -156,6 +156,12 @@ hl.device({
   scroll_factor = 6.0,
 })
 
+hl.device({
+  name = "razer-razer-deathadder-v3-pro-2",
+  sensitivity = -0.3,
+  scroll_factor = 1.0,
+})
+
 ---------------------
 ---- KEYBINDINGS ----
 ---------------------

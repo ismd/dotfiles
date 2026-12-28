@@ -99,7 +99,7 @@ text/vnd.typst=ec.desktop;
 [Default Applications]
 application/epub+zip=com.github.johnfactotum.Foliate.desktop
 application/json=ec.desktop
-application/pdf=org.kde.okular.desktop;
+application/pdf=org.kde.okular.desktop
 application/vnd.ms-publisher=ec.desktop
 application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-startcenter.desktop
 application/x-bittorrent=transmission-qt.desktop

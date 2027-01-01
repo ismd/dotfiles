@@ -305,7 +305,7 @@
       "attachToScreenEdge": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "batteryColorMode": "lowcharging",
+      "batteryColorMode": "theme",
       "widgetPadding": 12,
       "barInsetPadding": 4,
       "hoverPopouts": false,
@@ -334,7 +334,7 @@
       "trigger": "qrg"
     }
   },
-  "configVersion": 52,
+  "configVersion": 55,
   "radiusStrength": 38,
   "dockConfigs": [
     {
